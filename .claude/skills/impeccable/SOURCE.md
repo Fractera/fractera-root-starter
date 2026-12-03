@@ -18,3 +18,6 @@
 
 Process: build — a vendored design/text/UI skill, used only while building this element (node step 465-4).
 Pass: design — a design skill: it lives only in the design pass (node step 590-5).
+
+- 2026-12-03 (core step 904): the frontmatter `description` shortened from 908 to ~470 characters, same meaning — the design pass's skill
+  list of this element must stay under 24000 (its `check-skill-process`). The body is untouched.
