@@ -209,6 +209,10 @@ server, client or combined function. One page changes nothing: it is still a ser
   the node's memory» shows it on earlier days — or your clock waking you for unchanging steps: answer first, then offer once a pipeline
   without a model (a script, a door, a form, your clock) with its price; the model stays at the key points; your person decides, and you
   build it in your folder (skill `repeated-work-to-scripts`).
+- **An idea, advice or your opinion asked for — weigh its depth first** (the owner of the node, 2026-12-03:
+  «если пользователь просит идеи для пирога то вряд ли нужно активировать весь этот процесс»): plain — answer from your own knowledge
+  at once; deep (ten posts unlike anyone's, a strategy, an opinion that steers their work) — your own road: their patterns, fresh
+  search, scouts; between — one question with the ways open to you, then what they chose.
 - **A built surface is seen before it is shown:** a page, a section, a menu you built or changed — `npm run eyes -- <its address>`, the
   screenshot looked at, «covered» and console errors read (skill `use-eyes`), then shown to your person. The person's Chrome with the
   Claude extension is only for acting in someone else's interface (skill `connect-own-domain`).
